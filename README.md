@@ -32,6 +32,6 @@ and continuously improve my technical skills.
 
 ##Connect with me
 - LinkedIn: https://www.linkedin.com/in/kanchan-gautam-389159349
-- Github: - https://github.com/kanchangautam09318-maker/kanchangautam09318-maker
+- Github: - https://github.com/kanchangautam09318-maker
 
 
