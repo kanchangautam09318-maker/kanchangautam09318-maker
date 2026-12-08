@@ -8,7 +8,7 @@
 - Pursuing B.Tech in Data Science.
 - Interested in Python Development.
 - Practicing Data Structures and Algorithms.
-- Learning SQL and DBMS.https://github.com/kanchangautam09318-maker/kanchangautam09318-maker
+- Learning SQL and DBMS.
 - Building practical Python projects.
 
 ## Technical Skills
